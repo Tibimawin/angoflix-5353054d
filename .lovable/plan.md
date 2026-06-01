@@ -1,38 +1,49 @@
-## Página de Venda de IPTV
+## Resumo
+Adicionar seção de promoções por tempo limitado com contagem regressiva e badge de desconto, e converter todos os preços de Kwanzas (Kz) para Reais (R$) com valores de mercado brasileiro.
 
-Landing page completa em português, com estética "Midnight Indigo" (azul-marinho profundo + acentos indigo elétricos), foco em conversão via WhatsApp (+244 930 717 724).
+## O que será feito
 
-### Estrutura (rota única `/`)
+### 1. Nova seção `Promotions.tsx`
+- Componente posicionado entre `Hero` e `Features` na landing page
+- Banner de urgência com fundo em tom quente (vermelho/laranja) que contrasta com o Midnight Indigo
+- Badge "POR TEMPO LIMITADO" animado/pulsante
+- Contagem regressiva visual (dias, horas, minutos) — implementada com estado client-side (useEffect)
+- Oferta especial: **Plano Semestral** por R$ 99,90 (de R$ 179,40) — 44% OFF
+  - Preço original riscado
+  - Preço promocional em destaque grande
+  - Lista de benefícios inclusos
+  - CTA para WhatsApp com mensagem contextual sobre a promoção
+- Design: fundo com gradiente quente (vermelho-alaranjado), tipografia em negrito, sombra de glow na cor do destaque
 
-1. **Header fixo** — logo "StreamPro IPTV", navegação (Início, Planos, Canais, FAQ, Contato) e botão CTA "Falar no WhatsApp".
-2. **Hero** — título forte ("IPTV Premium em Angola — Mais de 15.000 canais"), subtítulo, dois CTAs (Ver Planos / WhatsApp), badges de confiança (4K, 24/7, Teste grátis), mockup visual de TV/celular.
-3. **Recursos/Benefícios** — grid de 6 cards: Canais ao vivo, Futebol (Premier, La Liga, Champions), Filmes & Séries, Qualidade 4K/FHD, Multi-dispositivos, Antifreezing.
-4. **Categorias de Canais** — destaque visual com logos/categorias (Esportes, Filmes, Infantil, Internacional, Documentários, Adulto opcional).
-5. **Planos & Preços** — 3 cards (Mensal, Trimestral, Anual) com plano "Mais Popular" destacado. Preços de exemplo em Kz com nota "valores ilustrativos — confirme no WhatsApp". Cada card tem CTA que abre WhatsApp com mensagem pré-preenchida.
-6. **Dispositivos Compatíveis** — Smart TV, Android, iOS, Fire Stick, MAG, PC, Chromecast.
-7. **Como Funciona** — 3 passos: Escolha o plano → Pague → Receba credenciais em minutos.
-8. **Depoimentos** — 3 cartões de clientes.
-9. **FAQ** — accordion com perguntas comuns (formas de pagamento, instalação, teste grátis, estabilidade, cancelamento).
-10. **CTA final** — banner full-width "Comece agora" + WhatsApp.
-11. **Footer** — contato, redes, copyright.
+### 2. Conversão de preços para Reais
+Atualizar `Pricing.tsx` e todos os CTAs de WhatsApp:
 
-### Conversão WhatsApp
-- Botão flutuante fixo (canto inferior direito) em todas as seções.
-- Todos os CTAs abrem `https://wa.me/244930717724?text=...` com mensagem contextual ao plano clicado.
+| Plano | Preço Novo (R$) | Desconto vs Mensal |
+|-------|-----------------|-------------------|
+| Mensal | R$ 29,90/mês | — |
+| Trimestral | R$ 69,90/3 meses | ~22% OFF |
+| Anual | R$ 199,90/ano | ~44% OFF |
 
-### Planos (exemplo, ajustáveis)
-- Mensal — 5.000 Kz
-- Trimestral — 13.000 Kz (Mais Popular)
-- Anual — 45.000 Kz
+- Todos os textos de preço mudam de "Kz" para "R$"
+- Descrições de desconto atualizadas para refletir economia real
+- Links de WhatsApp com mensagens em reais
+- Nota de rodapé atualizada para "Pix, cartão ou transferência"
 
-### Detalhes técnicos
-- Nova rota `src/routes/index.tsx` substituindo o placeholder.
-- Componentes em `src/components/iptv/` (Header, Hero, Features, Channels, Pricing, Devices, HowItWorks, Testimonials, FAQ, CTASection, Footer, WhatsAppFloat).
-- Tokens semânticos em `src/styles.css` (paleta Midnight Indigo em oklch, gradientes, sombras com glow indigo, fonte display "Space Grotesk" + body "Inter").
-- SEO completo em `head()` (title, description, og tags em PT).
-- shadcn já disponível (Button, Card, Accordion, Badge).
-- Ícones via `lucide-react`.
-- Imagem hero gerada (mockup TV com interface IPTV).
+### 3. Ajustes em outros componentes
+- `Hero.tsx`: remover referências a "Angola", atualizar headline para público brasileiro
+- `index.tsx`: atualizar meta tags (title e description) para Brasil
+- `Footer.tsx`: atualizar formas de pagamento para Pix, cartão, transferência
+- `Header.tsx`: garantir que links de navegação incluam âncora para a seção de promoções
 
-### Fora do escopo
-- Sem backend, sem checkout, sem auth. Conversão 100% via WhatsApp.
+## Design
+- A seção de promoções usa uma paleta de destaque quente (vermelho `#e63946`, laranja `#f4a261`) como contraste intenso contra o fundo Midnight Indigo
+- O efeito de urgência é reforçado por animação sutil no badge (pulse) e contagem regressiva em tempo real
+- Mantém a consistência tipográfica (Space Grotesk + Inter) e o sistema de tokens do `styles.css`
+
+## Arquivos afetados
+- `src/components/iptv/Promotions.tsx` (novo)
+- `src/components/iptv/Pricing.tsx` (editado)
+- `src/components/iptv/Hero.tsx` (editado)
+- `src/components/iptv/Footer.tsx` (editado)
+- `src/components/iptv/Header.tsx` (editado)
+- `src/routes/index.tsx` (editado)
