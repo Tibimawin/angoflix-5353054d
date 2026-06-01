@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Header } from "@/components/iptv/Header";
 import { Hero } from "@/components/iptv/Hero";
+import { Promotions } from "@/components/iptv/Promotions";
 import { Features } from "@/components/iptv/Features";
 import { Channels } from "@/components/iptv/Channels";
 import { Pricing } from "@/components/iptv/Pricing";
@@ -15,10 +16,10 @@ import { WhatsAppFloat } from "@/components/iptv/WhatsAppFloat";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "StreamPro IPTV — +15.000 canais ao vivo em Angola" },
-      { name: "description", content: "IPTV premium em Angola com mais de 15.000 canais, filmes e séries em 4K. Suporte 24/7 via WhatsApp. Ative em minutos." },
-      { property: "og:title", content: "StreamPro IPTV — +15.000 canais ao vivo em Angola" },
-      { property: "og:description", content: "IPTV premium em Angola com mais de 15.000 canais, filmes e séries em 4K. Suporte 24/7 via WhatsApp." },
+      { title: "StreamPro IPTV — +15.000 canais ao vivo a partir de R$ 29,90" },
+      { name: "description", content: "IPTV premium no Brasil com mais de 15.000 canais, filmes e séries em 4K. Promoção: 6 meses por R$ 99,90. Suporte 24/7 via WhatsApp." },
+      { property: "og:title", content: "StreamPro IPTV — +15.000 canais ao vivo" },
+      { property: "og:description", content: "IPTV premium no Brasil com mais de 15.000 canais. Promoção: 6 meses por R$ 99,90. Suporte 24/7 via WhatsApp." },
       { property: "og:type", content: "website" },
     ],
     links: [{ rel: "canonical", href: "/" }],
@@ -32,6 +33,7 @@ function IptvLanding() {
       <Header />
       <main>
         <Hero />
+        <Promotions />
         <Features />
         <Channels />
         <Pricing />

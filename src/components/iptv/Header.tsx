@@ -12,6 +12,7 @@ export function Header() {
           <span>StreamPro<span className="text-primary"> IPTV</span></span>
         </a>
         <nav className="hidden md:flex items-center gap-7 text-sm text-muted-foreground">
+          <a href="#promocoes" className="hover:text-foreground transition text-promo font-semibold">Promoções</a>
           <a href="#planos" className="hover:text-foreground transition">Planos</a>
           <a href="#canais" className="hover:text-foreground transition">Canais</a>
           <a href="#dispositivos" className="hover:text-foreground transition">Dispositivos</a>
