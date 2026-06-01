@@ -13,7 +13,7 @@ export function Hero() {
         <div>
           <div className="inline-flex items-center gap-2 rounded-full border border-border bg-card/50 px-3 py-1 text-xs text-muted-foreground mb-6">
             <Sparkles className="size-3 text-primary" />
-            Servidor premium em Angola
+            Servidor premium · Entrega para todo o Brasil
           </div>
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.05]">
             IPTV Premium com mais de <span className="text-gradient">15.000 canais</span> ao vivo

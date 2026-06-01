@@ -12,12 +12,13 @@ export function Footer() {
             StreamPro IPTV
           </div>
           <p className="mt-3 text-sm text-muted-foreground">
-            O serviço de IPTV premium mais completo de Angola.
+            O serviço de IPTV premium mais completo do Brasil.
           </p>
         </div>
         <div>
           <h4 className="font-semibold text-sm mb-3">Navegação</h4>
           <ul className="space-y-2 text-sm text-muted-foreground">
+            <li><a href="#promocoes" className="hover:text-foreground">Promoções</a></li>
             <li><a href="#planos" className="hover:text-foreground">Planos</a></li>
             <li><a href="#canais" className="hover:text-foreground">Canais</a></li>
             <li><a href="#dispositivos" className="hover:text-foreground">Dispositivos</a></li>
@@ -28,14 +29,14 @@ export function Footer() {
           <h4 className="font-semibold text-sm mb-3">Contato</h4>
           <ul className="space-y-2 text-sm text-muted-foreground">
             <li className="flex items-center gap-2"><Phone className="size-4 text-primary" /> +244 930 717 724</li>
-            <li className="flex items-center gap-2"><Mail className="size-4 text-primary" /> contato@streampro.ao</li>
-            <li className="flex items-center gap-2"><MapPin className="size-4 text-primary" /> Luanda, Angola</li>
+            <li className="flex items-center gap-2"><Mail className="size-4 text-primary" /> contato@streampro.tv</li>
+            <li className="flex items-center gap-2"><MapPin className="size-4 text-primary" /> Atendimento online · Brasil</li>
           </ul>
         </div>
         <div>
           <h4 className="font-semibold text-sm mb-3">Pagamentos</h4>
           <p className="text-sm text-muted-foreground">
-            Multicaixa Express, Unitel Money, Africell Money e transferência bancária.
+            Pix, cartão de crédito, boleto e transferência bancária.
           </p>
         </div>
       </div>
