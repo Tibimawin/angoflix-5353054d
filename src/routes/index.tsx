@@ -1,15 +1,15 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { Download, Play, Sparkles, Tv, Smartphone, Film, Star, Check, Globe } from "lucide-react";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { Download, Sparkles, Tv, Smartphone, Film, Check, Globe, Shield, Mail, Zap } from "lucide-react";
 import heroImg from "@/assets/angoflix-hero.jpg";
 import logo from "@/assets/angoflix-logo.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Angoflix — Filmes e séries grátis no seu celular" },
-      { name: "description", content: "Baixe o Angoflix grátis e assista a milhares de filmes, séries e novelas em alta qualidade. 100% gratuito, sem mensalidade." },
-      { property: "og:title", content: "Angoflix — App de streaming 100% grátis" },
-      { property: "og:description", content: "Baixe o Angoflix e assista filmes e séries sem pagar nada." },
+      { title: "Angoflix — Player de Vídeo de Alta Performance para Android" },
+      { name: "description", content: "Angoflix é um player de vídeo moderno para Android com streaming otimizado, suporte a alta definição e interface intuitiva." },
+      { property: "og:title", content: "Angoflix — Player de Vídeo para Android" },
+      { property: "og:description", content: "Player de vídeo de alta performance, otimizado para dispositivos Android." },
       { property: "og:type", content: "website" },
       { property: "og:image", content: logo.url },
     ],
@@ -22,6 +22,7 @@ export const Route = createFileRoute("/")({
 });
 
 const APK_URL = "#download";
+const SUPPORT_EMAIL = "tibimfotografo@gmail.com";
 
 function AngoflixPage() {
   return (
@@ -34,7 +35,7 @@ function AngoflixPage() {
           </a>
           <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-muted-foreground">
             <a href="#features" className="hover:text-foreground transition-colors">Recursos</a>
-            <a href="#install" className="hover:text-foreground transition-colors">Como instalar</a>
+            <a href="#install" className="hover:text-foreground transition-colors">Instalação</a>
             <a href="#faq" className="hover:text-foreground transition-colors">FAQ</a>
           </nav>
           <a
@@ -49,87 +50,52 @@ function AngoflixPage() {
       {/* Hero */}
       <section className="relative pt-32 pb-24 md:pt-40 md:pb-32">
         <div
-          className="absolute inset-0 -z-10 opacity-40"
+          className="absolute inset-0 -z-10 opacity-30"
           style={{ backgroundImage: `url(${heroImg})`, backgroundSize: "cover", backgroundPosition: "center" }}
           aria-hidden
         />
-        <div className="absolute inset-0 -z-10 bg-gradient-to-b from-background/60 via-background/85 to-background" aria-hidden />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-b from-background/70 via-background/90 to-background" aria-hidden />
 
-        <div className="container mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
-          <div>
-            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-promo/40 bg-promo/10 text-promo text-xs font-semibold uppercase tracking-wider">
-              <Sparkles className="w-3.5 h-3.5" /> 100% Grátis · Sem mensalidade
-            </span>
-            <h1 className="mt-6 font-display font-bold text-5xl md:text-7xl leading-[1.05] tracking-tight">
-              Cinema na palma da <span className="bg-gradient-to-r from-promo to-promo-glow bg-clip-text text-transparent">sua mão</span>.
-            </h1>
-            <p className="mt-6 text-lg md:text-xl text-muted-foreground max-w-xl">
-              O <strong className="text-foreground">Angoflix</strong> é o app gratuito feito em Angola para assistir milhares de filmes, séries e novelas em alta qualidade, onde e quando quiser.
-            </p>
+        <div className="container mx-auto px-6 text-center max-w-4xl">
+          <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-promo/40 bg-promo/10 text-promo text-xs font-semibold uppercase tracking-wider">
+            <Sparkles className="w-3.5 h-3.5" /> App gratuito · Android
+          </span>
+          <h1 className="mt-6 font-display font-bold text-5xl md:text-7xl leading-[1.05] tracking-tight">
+            Player de Vídeo de <span className="bg-gradient-to-r from-promo to-promo-glow bg-clip-text text-transparent">Alta Performance</span>
+          </h1>
+          <p className="mt-6 text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto">
+            <strong className="text-foreground">Angoflix</strong> é um player de vídeo moderno com streaming otimizado para dispositivos Android, suporte a alta definição e uma interface limpa e intuitiva.
+          </p>
 
-            <div className="mt-10 flex flex-wrap gap-4">
-              <a
-                href={APK_URL}
-                className="group inline-flex items-center gap-3 px-7 py-4 rounded-full bg-gradient-to-r from-promo to-promo-glow text-white font-bold text-base shadow-promo hover:scale-105 transition-transform"
-              >
-                <Download className="w-5 h-5 group-hover:animate-bounce" />
-                Baixar Angoflix grátis
-              </a>
-              <a
-                href="#features"
-                className="inline-flex items-center gap-2 px-7 py-4 rounded-full border border-border bg-card/50 backdrop-blur hover:bg-card transition-colors font-semibold"
-              >
-                Saber mais
-              </a>
-            </div>
-
-            <div className="mt-10 flex items-center gap-6 text-sm text-muted-foreground">
-              <div className="flex items-center gap-1">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-4 h-4 fill-gold text-gold" />
-                ))}
-                <span className="ml-2 font-semibold text-foreground">4.9</span>
-              </div>
-              <div>+50.000 downloads</div>
-            </div>
+          <div className="mt-10 flex justify-center">
+            <a
+              href={APK_URL}
+              className="group inline-flex items-center gap-3 px-8 py-5 rounded-full bg-gradient-to-r from-promo to-promo-glow text-white font-bold text-lg shadow-promo hover:scale-105 transition-transform"
+            >
+              <Download className="w-6 h-6 group-hover:animate-bounce" />
+              Baixar Aplicativo (APK)
+            </a>
           </div>
-
-          {/* Phone mockup */}
-          <div className="relative mx-auto">
-            <div className="absolute -inset-10 bg-promo/30 blur-3xl rounded-full -z-10" aria-hidden />
-            <div className="relative w-[280px] md:w-[320px] aspect-[9/19] rounded-[2.5rem] border-[10px] border-zinc-900 shadow-2xl overflow-hidden bg-zinc-900">
-              <img src={heroImg} alt="Angoflix app preview" className="absolute inset-0 w-full h-full object-cover" />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-black/40" />
-              <div className="absolute top-4 left-1/2 -translate-x-1/2 w-24 h-5 bg-black rounded-full" />
-              <img src={logo.url} alt="Angoflix" className="absolute top-12 left-1/2 -translate-x-1/2 h-8 w-auto" />
-              <div className="absolute bottom-6 inset-x-5 p-4 rounded-2xl bg-white/10 backdrop-blur-md border border-white/20">
-                <p className="text-xs text-white/80">Em destaque</p>
-                <p className="font-bold text-white">Continue assistindo</p>
-                <div className="mt-2 h-1.5 bg-white/20 rounded-full overflow-hidden">
-                  <div className="h-full w-2/3 bg-promo rounded-full" />
-                </div>
-              </div>
-            </div>
-          </div>
+          <p className="mt-4 text-sm text-muted-foreground">Compatível com Android 6.0+ · ~25 MB</p>
         </div>
       </section>
 
       {/* Features */}
       <section id="features" className="py-24 bg-card/30">
         <div className="container mx-auto px-6">
-          <div className="max-w-2xl">
-            <h2 className="font-display font-bold text-4xl md:text-5xl">Tudo que você ama, sem pagar nada</h2>
-            <p className="mt-4 text-muted-foreground text-lg">Recursos pensados para uma experiência cinematográfica completa.</p>
+          <div className="max-w-2xl mx-auto text-center">
+            <h2 className="font-display font-bold text-4xl md:text-5xl">Recursos do Aplicativo</h2>
+            <p className="mt-4 text-muted-foreground text-lg">Tecnologia de reprodução de vídeo otimizada para a melhor experiência em Android.</p>
           </div>
 
           <div className="mt-14 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              { icon: Film, title: "Milhares de títulos", desc: "Catálogo enorme de filmes, séries, novelas e desenhos atualizado todos os dias." },
-              { icon: Tv, title: "Qualidade HD & 4K", desc: "Assista em alta definição com transmissão suave, mesmo em conexões mais lentas." },
-              { icon: Smartphone, title: "Funciona em qualquer Android", desc: "Leve, rápido e otimizado para celulares, tablets e TV Box." },
-              { icon: Globe, title: "Legendado e dublado", desc: "Escolha o áudio e a legenda que preferir em um toque." },
-              { icon: Sparkles, title: "Sem anúncios irritantes", desc: "Foque no que importa: a história que você está vendo." },
-              { icon: Download, title: "Download offline", desc: "Baixe e assista onde quiser, sem usar a sua internet." },
+              { icon: Zap, title: "Streaming Otimizado", desc: "Algoritmo de buffer adaptativo que ajusta a qualidade conforme a sua conexão." },
+              { icon: Tv, title: "Suporte HD & 4K", desc: "Reprodução em alta definição com decodificação por hardware quando disponível." },
+              { icon: Smartphone, title: "Otimizado para Android", desc: "Aplicativo leve, rápido e compatível com celulares, tablets e Android TV." },
+              { icon: Globe, title: "Múltiplos Formatos", desc: "Compatibilidade com os principais codecs e formatos de vídeo do mercado." },
+              { icon: Film, title: "Interface Intuitiva", desc: "Design moderno e organizado para uma navegação simples e agradável." },
+              { icon: Shield, title: "Seguro e Estável", desc: "Aplicativo verificado, com atualizações regulares e foco em desempenho." },
             ].map((f) => (
               <div
                 key={f.title}
@@ -150,14 +116,14 @@ function AngoflixPage() {
       <section id="install" className="py-24">
         <div className="container mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
           <div>
-            <h2 className="font-display font-bold text-4xl md:text-5xl">Comece em 3 passos</h2>
-            <p className="mt-4 text-muted-foreground text-lg">Instale o Angoflix no seu Android em menos de um minuto.</p>
+            <h2 className="font-display font-bold text-4xl md:text-5xl">Instalação em 3 passos</h2>
+            <p className="mt-4 text-muted-foreground text-lg">Instale o Angoflix no seu dispositivo Android em menos de um minuto.</p>
 
             <ol className="mt-10 space-y-6">
               {[
-                { t: "Baixe o APK", d: "Toque no botão de download e salve o arquivo no seu celular." },
-                { t: "Permita a instalação", d: "Vá em Configurações e ative \"Fontes desconhecidas\" caso solicitado." },
-                { t: "Abra e aproveite", d: "Pronto! Escolha um título e dê play. Não precisa criar conta." },
+                { t: "Baixe o APK", d: "Toque no botão de download e salve o arquivo no seu dispositivo." },
+                { t: "Permita a instalação", d: "Em Configurações, autorize a instalação de aplicativos de fontes externas, se solicitado." },
+                { t: "Abra e utilize", d: "Pronto! Abra o aplicativo e comece a usar imediatamente." },
               ].map((s, i) => (
                 <li key={s.t} className="flex gap-4">
                   <div className="shrink-0 w-10 h-10 rounded-full bg-gradient-to-br from-promo to-promo-glow grid place-items-center font-bold text-white">
@@ -174,14 +140,14 @@ function AngoflixPage() {
 
           <div className="relative p-8 md:p-12 rounded-3xl bg-gradient-to-br from-promo/20 via-card to-card border border-promo/30 shadow-promo">
             <img src={logo.url} alt="Angoflix" className="h-10 w-auto mb-6" />
-            <h3 className="font-display font-bold text-3xl">Está incluído</h3>
+            <h3 className="font-display font-bold text-3xl">Características técnicas</h3>
             <ul className="mt-6 space-y-3">
               {[
-                "Acesso total ao catálogo",
-                "Sem cobrança, agora e sempre",
+                "Decodificação por hardware (quando suportado)",
+                "Buffer adaptativo conforme a conexão",
+                "Interface responsiva e otimizada",
                 "Atualizações automáticas",
-                "Suporte rápido via WhatsApp",
-                "Compatível com Chromecast",
+                "Baixo consumo de bateria",
               ].map((b) => (
                 <li key={b} className="flex items-center gap-3">
                   <Check className="w-5 h-5 text-promo" /> <span>{b}</span>
@@ -194,7 +160,7 @@ function AngoflixPage() {
               href={APK_URL}
               className="mt-8 inline-flex w-full justify-center items-center gap-3 px-7 py-4 rounded-full bg-gradient-to-r from-promo to-promo-glow text-white font-bold text-lg shadow-promo hover:scale-[1.02] transition-transform"
             >
-              <Download className="w-5 h-5" /> Baixar agora — Grátis
+              <Download className="w-5 h-5" /> Baixar Aplicativo (APK)
             </a>
             <p className="mt-3 text-center text-xs text-muted-foreground">Versão para Android · ~25 MB</p>
           </div>
@@ -207,10 +173,10 @@ function AngoflixPage() {
           <h2 className="font-display font-bold text-4xl md:text-5xl text-center">Perguntas frequentes</h2>
           <div className="mt-12 space-y-4">
             {[
-              { q: "O Angoflix é realmente grátis?", a: "Sim! 100% gratuito, sem mensalidade, sem cartão de crédito e sem pegadinhas." },
-              { q: "Preciso criar uma conta?", a: "Não. Basta baixar o app, abrir e começar a assistir imediatamente." },
-              { q: "Funciona na minha Smart TV?", a: "Sim, funciona em Android TV, TV Box e qualquer dispositivo Android. Também é possível usar Chromecast." },
-              { q: "É seguro instalar?", a: "Sim, o APK é verificado e não contém vírus. Recomendamos baixar somente do site oficial." },
+              { q: "O aplicativo é gratuito?", a: "Sim. O Angoflix é um aplicativo gratuito, sem assinaturas ou cobranças." },
+              { q: "Preciso criar uma conta?", a: "Não. Basta instalar e abrir para começar a utilizar o player." },
+              { q: "Quais dispositivos são compatíveis?", a: "Smartphones, tablets e dispositivos Android TV com Android 6.0 ou superior." },
+              { q: "É seguro instalar?", a: "Sim. O APK é distribuído oficialmente neste site, sem código malicioso." },
             ].map((item) => (
               <details key={item.q} className="group p-5 rounded-xl border border-border bg-card/60 hover:border-promo/40 transition-colors">
                 <summary className="font-semibold cursor-pointer list-none flex justify-between items-center">
@@ -229,22 +195,47 @@ function AngoflixPage() {
         <div className="container mx-auto px-6 text-center max-w-3xl">
           <img src={logo.url} alt="Angoflix" className="h-16 w-auto mx-auto mb-6" />
           <h2 className="font-display font-bold text-4xl md:text-6xl leading-tight">
-            Pronto para começar a maratonar?
+            Experimente o Angoflix agora
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            Junte-se a milhares de pessoas que já assistem de graça no Angoflix.
+            Baixe o aplicativo e tenha uma experiência de reprodução de vídeo fluida no seu Android.
           </p>
           <a
             href={APK_URL}
             className="mt-8 inline-flex items-center gap-3 px-8 py-5 rounded-full bg-gradient-to-r from-promo to-promo-glow text-white font-bold text-lg shadow-promo hover:scale-105 transition-transform"
           >
-            <Download className="w-6 h-6" /> Baixar Angoflix grátis
+            <Download className="w-6 h-6" /> Baixar Aplicativo (APK)
           </a>
         </div>
       </section>
 
-      <footer className="border-t border-border/40 py-8 text-center text-sm text-muted-foreground">
-        © {new Date().getFullYear()} Angoflix. Todos os direitos reservados.
+      <footer className="border-t border-border/40 py-12">
+        <div className="container mx-auto px-6 grid md:grid-cols-3 gap-8 text-sm">
+          <div>
+            <img src={logo.url} alt="Angoflix" className="h-8 w-auto mb-3" />
+            <p className="text-muted-foreground">Player de vídeo de alta performance para Android.</p>
+          </div>
+          <div>
+            <h4 className="font-display font-semibold text-foreground mb-3">Legal</h4>
+            <ul className="space-y-2 text-muted-foreground">
+              <li>
+                <Link to="/privacidade" className="hover:text-foreground transition-colors inline-flex items-center gap-2">
+                  <Shield className="w-4 h-4" /> Política de Privacidade
+                </Link>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 className="font-display font-semibold text-foreground mb-3">Suporte</h4>
+            <p className="text-muted-foreground">Contato:</p>
+            <a href={`mailto:${SUPPORT_EMAIL}`} className="inline-flex items-center gap-2 text-promo hover:underline">
+              <Mail className="w-4 h-4" /> {SUPPORT_EMAIL}
+            </a>
+          </div>
+        </div>
+        <div className="container mx-auto px-6 mt-8 pt-6 border-t border-border/40 text-center text-xs text-muted-foreground">
+          © {new Date().getFullYear()} Angoflix. Todos os direitos reservados.
+        </div>
       </footer>
     </div>
   );
