@@ -116,7 +116,7 @@ function AngoflixPage() {
                 Ver o app em ação ↓
               </a>
             </div>
-            <p className="mt-4 text-sm text-muted-foreground">Android 6.0+ · ~25 MB · sem assinatura</p>
+            <p className="mt-4 text-sm text-muted-foreground">Android 6.0+ · v1.2.1 · ~25 MB · sem assinatura</p>
           </div>
 
           <div className="relative">
@@ -264,7 +264,7 @@ function AngoflixPage() {
             >
               <Download className="w-4 h-4 text-promo" /> Link Alternativo (Dropbox)
             </a>
-            <p className="mt-3 text-center text-xs text-muted-foreground">Android · ~25 MB · 100% grátis</p>
+            <p className="mt-3 text-center text-xs text-muted-foreground">Android · v1.2.1 · ~25 MB · 100% grátis</p>
           </div>
         </div>
       </section>
