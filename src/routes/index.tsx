@@ -31,6 +31,7 @@ export const Route = createFileRoute("/")({
 });
 
 const APK_URL = "https://www.mediafire.com/file/lp4m900xixlo4gh/AngoFlix_V21.apk/file";
+const APK_URL_DROPBOX = "https://www.dropbox.com/scl/fi/2ypfonr936mq4sbn3o80x/AngoFlix-V21.apk?rlkey=aobn7kab450gihd65yi7doeib&st=zihv5gfl&dl=1";
 const SUPPORT_EMAIL = "tibimfotografo@gmail.com";
 
 function PhoneFrame({ src, alt, className = "" }: { src: string; alt: string; className?: string }) {
@@ -95,14 +96,22 @@ function AngoflixPage() {
               Filmes, séries, animes, novelas, canais ao vivo, shorts e muito mais — tudo num só app, gratuito e feito para si.
             </p>
 
-            <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center">
-              <a
-                href={APK_URL}
-                className="group inline-flex items-center gap-3 px-8 py-5 rounded-full bg-gradient-to-r from-promo to-promo-glow text-white font-bold text-lg shadow-promo hover:scale-105 transition-transform"
-              >
-                <Download className="w-6 h-6 group-hover:animate-bounce" />
-                Baixar Aplicativo (APK)
-              </a>
+            <div className="mt-10 flex flex-col gap-4 justify-center lg:justify-start items-center lg:items-start">
+              <div className="flex flex-col sm:flex-row gap-4">
+                <a
+                  href={APK_URL}
+                  className="group inline-flex items-center gap-3 px-8 py-5 rounded-full bg-gradient-to-r from-promo to-promo-glow text-white font-bold text-lg shadow-promo hover:scale-105 transition-transform"
+                >
+                  <Download className="w-6 h-6 group-hover:animate-bounce" />
+                  Baixar Aplicativo (APK)
+                </a>
+                <a
+                  href={APK_URL_DROPBOX}
+                  className="inline-flex items-center gap-2 px-6 py-5 rounded-full border border-border bg-card/80 text-foreground font-semibold text-base hover:border-promo/40 hover:bg-card transition-colors"
+                >
+                  <Download className="w-5 h-5 text-promo" /> Link Alternativo (Dropbox)
+                </a>
+              </div>
               <a href="#galeria" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
                 Ver o app em ação ↓
               </a>
@@ -249,6 +258,12 @@ function AngoflixPage() {
             >
               <Download className="w-5 h-5" /> Baixar Aplicativo (APK)
             </a>
+            <a
+              href={APK_URL_DROPBOX}
+              className="mt-3 inline-flex w-full justify-center items-center gap-2 px-7 py-3 rounded-full border border-border bg-card/60 text-foreground font-semibold hover:border-promo/40 hover:bg-card transition-colors"
+            >
+              <Download className="w-4 h-4 text-promo" /> Link Alternativo (Dropbox)
+            </a>
             <p className="mt-3 text-center text-xs text-muted-foreground">Android · ~25 MB · 100% grátis</p>
           </div>
         </div>
@@ -288,12 +303,20 @@ function AngoflixPage() {
           <p className="mt-4 text-lg text-muted-foreground">
             Baixe agora e descubra porque o Angoflix é o app de streaming favorito dos angolanos.
           </p>
-          <a
-            href={APK_URL}
-            className="mt-8 inline-flex items-center gap-3 px-8 py-5 rounded-full bg-gradient-to-r from-promo to-promo-glow text-white font-bold text-lg shadow-promo hover:scale-105 transition-transform"
-          >
-            <Download className="w-6 h-6" /> Baixar Aplicativo (APK)
-          </a>
+          <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center items-center">
+            <a
+              href={APK_URL}
+              className="inline-flex items-center gap-3 px-8 py-5 rounded-full bg-gradient-to-r from-promo to-promo-glow text-white font-bold text-lg shadow-promo hover:scale-105 transition-transform"
+            >
+              <Download className="w-6 h-6" /> Baixar Aplicativo (APK)
+            </a>
+            <a
+              href={APK_URL_DROPBOX}
+              className="inline-flex items-center gap-2 px-6 py-5 rounded-full border border-border bg-card/80 text-foreground font-semibold text-base hover:border-promo/40 hover:bg-card transition-colors"
+            >
+              <Download className="w-5 h-5 text-promo" /> Link Alternativo (Dropbox)
+            </a>
+          </div>
         </div>
       </section>
 
