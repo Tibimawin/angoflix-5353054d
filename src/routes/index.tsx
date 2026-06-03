@@ -21,7 +21,7 @@ export const Route = createFileRoute("/")({
   component: AngoflixPage,
 });
 
-const APK_URL = "#download";
+const APK_URL = "https://www.mediafire.com/file/lp4m900xixlo4gh/AngoFlix_V21.apk/file";
 const SUPPORT_EMAIL = "tibimfotografo@gmail.com";
 
 function AngoflixPage() {
