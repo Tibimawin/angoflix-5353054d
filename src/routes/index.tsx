@@ -85,7 +85,7 @@ function AngoflixPage() {
         <div className="container mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
           <div className="text-center lg:text-left">
             <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-promo/40 bg-promo/10 text-promo text-xs font-semibold uppercase tracking-wider">
-              <Sparkles className="w-3.5 h-3.5" /> Página Oficial · 100% Grátis
+              <Sparkles className="w-3.5 h-3.5" /> Página Oficial · v1.2.1 · 100% Grátis
             </span>
             <h1 className="mt-6 font-display font-bold text-5xl md:text-6xl lg:text-7xl leading-[1.05] tracking-tight">
               <span className="bg-gradient-to-r from-promo to-promo-glow bg-clip-text text-transparent">Angoflix</span>
@@ -116,7 +116,7 @@ function AngoflixPage() {
                 Ver o app em ação ↓
               </a>
             </div>
-            <p className="mt-4 text-sm text-muted-foreground">Android 6.0+ · ~25 MB · sem assinatura</p>
+            <p className="mt-4 text-sm text-muted-foreground">Android 6.0+ · v1.2.1 · ~25 MB · sem assinatura</p>
           </div>
 
           <div className="relative">
@@ -264,7 +264,7 @@ function AngoflixPage() {
             >
               <Download className="w-4 h-4 text-promo" /> Link Alternativo (Dropbox)
             </a>
-            <p className="mt-3 text-center text-xs text-muted-foreground">Android · ~25 MB · 100% grátis</p>
+            <p className="mt-3 text-center text-xs text-muted-foreground">Android · v1.2.1 · ~25 MB · 100% grátis</p>
           </div>
         </div>
       </section>
