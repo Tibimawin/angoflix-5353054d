@@ -31,6 +31,7 @@ export const Route = createFileRoute("/")({
 });
 
 const APK_URL = "https://www.mediafire.com/file/lp4m900xixlo4gh/AngoFlix_V21.apk/file";
+const APK_URL_DROPBOX = "https://www.dropbox.com/scl/fi/2ypfonr936mq4sbn3o80x/AngoFlix-V21.apk?rlkey=aobn7kab450gihd65yi7doeib&st=zihv5gfl&dl=1";
 const SUPPORT_EMAIL = "tibimfotografo@gmail.com";
 
 function PhoneFrame({ src, alt, className = "" }: { src: string; alt: string; className?: string }) {
