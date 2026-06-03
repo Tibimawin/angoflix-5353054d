@@ -1,16 +1,16 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Download, Sparkles, Tv, Smartphone, Film, Check, Globe, Shield, Mail, Zap, Radio, PlayCircle, Heart, Star } from "lucide-react";
-import logo from "@/assets/angoflix-logo.png.asset.json";
-import splash from "@/assets/screens/photo_2026-06-03_00-16-54.jpg.asset.json";
-import home from "@/assets/screens/photo_2026-06-03_00-16-56.jpg.asset.json";
-import profile from "@/assets/screens/photo_2026-06-03_00-16-59.jpg.asset.json";
-import shorts from "@/assets/screens/photo_2026-06-03_00-17-01.jpg.asset.json";
-import canais from "@/assets/screens/photo_2026-06-03_00-17-03.jpg.asset.json";
-import explorar from "@/assets/screens/photo_2026-06-03_00-17-04.jpg.asset.json";
-import filmeDetalhe from "@/assets/screens/photo_2026-06-03_00-17-06.jpg.asset.json";
-import filmesGrid from "@/assets/screens/photo_2026-06-03_00-17-09.jpg.asset.json";
-import filmesGrid2 from "@/assets/screens/photo_2026-06-03_00-17-12.jpg.asset.json";
-import justiceiro from "@/assets/screens/photo_2026-06-03_00-17-13.jpg.asset.json";
+const logo = { url: "/brand/angoflix-logo.png" };
+const splash = { url: "/screens/splash.jpg" };
+const home = { url: "/screens/home.jpg" };
+const profile = { url: "/screens/profile.jpg" };
+const shorts = { url: "/screens/shorts.jpg" };
+const canais = { url: "/screens/canais.jpg" };
+const explorar = { url: "/screens/explorar.jpg" };
+const filmeDetalhe = { url: "/screens/filme-detalhe.jpg" };
+const filmesGrid = { url: "/screens/filmes-grid.jpg" };
+const filmesGrid2 = { url: "/screens/filmes-grid2.jpg" };
+const justiceiro = { url: "/screens/justiceiro.jpg" };
 
 export const Route = createFileRoute("/")({
   head: () => ({
