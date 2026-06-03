@@ -303,12 +303,20 @@ function AngoflixPage() {
           <p className="mt-4 text-lg text-muted-foreground">
             Baixe agora e descubra porque o Angoflix é o app de streaming favorito dos angolanos.
           </p>
-          <a
-            href={APK_URL}
-            className="mt-8 inline-flex items-center gap-3 px-8 py-5 rounded-full bg-gradient-to-r from-promo to-promo-glow text-white font-bold text-lg shadow-promo hover:scale-105 transition-transform"
-          >
-            <Download className="w-6 h-6" /> Baixar Aplicativo (APK)
-          </a>
+          <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center items-center">
+            <a
+              href={APK_URL}
+              className="inline-flex items-center gap-3 px-8 py-5 rounded-full bg-gradient-to-r from-promo to-promo-glow text-white font-bold text-lg shadow-promo hover:scale-105 transition-transform"
+            >
+              <Download className="w-6 h-6" /> Baixar Aplicativo (APK)
+            </a>
+            <a
+              href={APK_URL_DROPBOX}
+              className="inline-flex items-center gap-2 px-6 py-5 rounded-full border border-border bg-card/80 text-foreground font-semibold text-base hover:border-promo/40 hover:bg-card transition-colors"
+            >
+              <Download className="w-5 h-5 text-promo" /> Link Alternativo (Dropbox)
+            </a>
+          </div>
         </div>
       </section>
 
