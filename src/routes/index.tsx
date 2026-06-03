@@ -258,6 +258,12 @@ function AngoflixPage() {
             >
               <Download className="w-5 h-5" /> Baixar Aplicativo (APK)
             </a>
+            <a
+              href={APK_URL_DROPBOX}
+              className="mt-3 inline-flex w-full justify-center items-center gap-2 px-7 py-3 rounded-full border border-border bg-card/60 text-foreground font-semibold hover:border-promo/40 hover:bg-card transition-colors"
+            >
+              <Download className="w-4 h-4 text-promo" /> Link Alternativo (Dropbox)
+            </a>
             <p className="mt-3 text-center text-xs text-muted-foreground">Android · ~25 MB · 100% grátis</p>
           </div>
         </div>
